@@ -1,1 +1,1 @@
-# LandingPageClone
+This is a clone of a landing page for a fictional coffee shop located in Mattoon, Illinois. It features a menu, location on google maps, and a daily special menu on the homepage. This is what the difference between mobile and desktop looks like 
